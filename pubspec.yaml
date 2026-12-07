@@ -62,7 +62,7 @@ dev_dependencies:
     sdk: flutter
   json_serializable: 6.15.2
   mocktail: 1.0.5
-  permission_handler_platform_interface: 4.4.1
+  permission_handler_platform_interface: 4.5.0
   plugin_platform_interface: 2.1.8
   test_cov_console: 0.2.2
 
