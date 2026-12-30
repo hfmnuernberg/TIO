@@ -165,7 +165,7 @@ jobs:
         components: llvm-tools
 
     - name: Install cargo-llvm-cov
-      uses: taiki-e/install-action@v2.91.9
+      uses: taiki-e/install-action@v2.91.10
       with:
         tool: cargo-llvm-cov
 
